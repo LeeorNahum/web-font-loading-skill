@@ -1,11 +1,10 @@
 ---
-
-## name: web-font-loading-skill
-
+name: web-font-loading
 description: Guides correct font loading decisions to prevent FOUT (Flash of Unstyled Text). Use when choosing fonts, setting up typography, or working on any web surface where custom fonts are involved.
 metadata:
   author: Leeor Nahum
-  version: "1.0"
+  version: "1.1"
+---
 
 The goal on every surface is zero FOUT (Flash of Unstyled Text) — when a browser renders text in a fallback font before the custom font downloads, then "flashes" to the brand font. The right strategy is determined entirely by when and how the environment renders text.
 
